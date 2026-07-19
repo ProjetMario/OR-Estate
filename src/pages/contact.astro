@@ -8,5 +8,7 @@ import contactData from "../data/contact.json";
 
 <BaseLayout>
   <BaseHead title="Contact" />
-  <ContactSection data={contactData} client:load />
+  <div class="pt-20 md:pt-28">
+    <ContactSection data={contactData} client:load />
+  </div>
 </BaseLayout>

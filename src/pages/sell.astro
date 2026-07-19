@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import { MotionWrapper, MotionChild } from "../components/utils/MotionWrapper.jsx";
+import Stats from "../components/landing/Stats.jsx";
+---
+
+<BaseLayout>
+  <BaseHead title="Sell Your Property" />
+
+  <!-- Hero -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-16 md:pt-40 md:pb-20">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">Sell With Us</span>
+    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-normal text-[#1A1A1A] leading-tight max-w-3xl">
+      Entrust us with your exceptional property
+    </h1>
+    <p class="mt-6 text-base font-light text-gray-500 leading-relaxed max-w-2xl">
+      Benefit from our expertise, global network, and bespoke marketing strategy to achieve the best outcome for your property sale.
+    </p>
+  </section>
+
+  <!-- Process Steps -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 section-padding">
+    <div class="mb-14">
+      <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Our Process</span>
+      <h2 class="font-heading text-3xl md:text-4xl font-normal text-[#1A1A1A]">A refined approach to selling</h2>
+    </div>
+
+    <MotionWrapper type="fade-up" isContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[#E8E5E0]" client:load>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">01</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Valuation</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Precise market analysis and expert valuation based on comparable sales and market trends.</p>
+      </MotionChild>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">02</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Strategy</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Tailored marketing plan with professional photography, virtual tours, and targeted buyer outreach.</p>
+      </MotionChild>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">03</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Negotiation</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Expert negotiation with qualified buyers, protecting your interests while maximizing value.</p>
+      </MotionChild>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">04</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Closing</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Seamless transaction management from offer acceptance through to final completion.</p>
+      </MotionChild>
+    </MotionWrapper>
+  </section>
+
+  <!-- Stats -->
+  <Stats data={[
+    { "value": "45 days", "label": "Average Time to Sell" },
+    { "value": "103%", "label": "Avg. Asking Price Achieved" },
+    { "value": "92%", "label": "Off-Market Sales" },
+    { "value": "€850M", "label": "Sold in 2023" }
+  ]} client:load />
+
+  <!-- CTA -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 section-padding">
+    <MotionWrapper type="fade-up" className="bg-[#1A1A1A] px-8 py-16 md:px-16 md:py-20 text-center" client:load>
+      <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">Free Valuation</span>
+      <h2 class="font-heading text-2xl sm:text-3xl md:text-4xl font-normal text-white mb-4 max-w-2xl mx-auto">
+        Ready to discover the value of your property?
+      </h2>
+      <p class="text-sm font-light text-white/60 mb-10 max-w-md mx-auto">
+        Request a confidential, no-obligation valuation from our expert team.
+      </p>
+      <a href="/contact" class="btn-gold">Request a Valuation</a>
+    </MotionWrapper>
+  </section>
+</BaseLayout>

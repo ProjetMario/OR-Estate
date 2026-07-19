@@ -1,8 +1,29 @@
 {
-  "brand": "Dyson Tech.",
-  "description": "Dyson is a British technology company renowned for revolutionizing household appliances through innovative engineering and sleek design. Founded by Sir James Dyson, the brand is best known for its pioneering use of cyclonic vacuum technology, bladeless fans, and advanced hair care tools.",
-  "privacyUrl": "/privacy",
-  "privacyLabel": "Privacy Policy",
-  "termsUrl": "/privacy",
-  "termsLabel": "Terms of Service"
+  "brand": "Or Estates",
+  "description": "Luxury real estate agency dedicated to exceptional properties and the French art of living. Curating the world's finest residences for discerning clients since 2010.",
+  "address": "48 Avenue Montaigne, 75008 Paris, France",
+  "email": "contact@or-estates.com",
+  "phone": "+33 1 42 56 78 90",
+  "links": [
+    { "label": "Properties", "href": "/properties" },
+    { "label": "Services", "href": "/services" },
+    { "label": "About", "href": "/about" },
+    { "label": "Magazine", "href": "/magazine" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "social": [
+    { "label": "Instagram", "href": "https://instagram.com/orestates" },
+    { "label": "LinkedIn", "href": "https://linkedin.com/company/orestates" }
+  ],
+  "privacyUrl": "/politique-confidentialite",
+  "privacyLabel": "Confidentialité",
+  "termsUrl": "/mentions-legales",
+  "termsLabel": "Mentions légales",
+  "legalLinks": [
+    { "label": "Legal Notice", "href": "/mentions-legales" },
+    { "label": "GDPR", "href": "/rgpd" },
+    { "label": "Fees", "href": "/honoraires" },
+    { "label": "Privacy", "href": "/politique-confidentialite" }
+  ],
+  "copyright": "© 2024 Or Estates — A brand of FLEX IMMO SAS. All rights reserved."
 }

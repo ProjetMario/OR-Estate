@@ -1,0 +1,131 @@
+{
+  "updated": "17/07/2026",
+  "sections": [
+    {
+      "title": "1. Agency Identification",
+      "content": [
+        "Company name: FLEX IMMO",
+        "Legal form: Simplified joint-stock company (SAS)",
+        "Trading name: OR ESTATES is a brand of FLEX IMMO",
+        "Type of agency: Real estate agency specialising in luxury property",
+        "Trade name: FLEX IMMO",
+        "Brand: OR ESTATES",
+        "Registered office: 93 CHEMIN DE LA COMBE, 73420 VOGLANS, France",
+        "Phone: +33 7 57 83 02 62",
+        "Email: contact@or-estates.com",
+        "Publication director: Zelenika Mario"
+      ]
+    },
+    {
+      "title": "2. Mandatory Registrations",
+      "content": [
+        "SIREN number: 989123633",
+        "SIRET number: 98912363300012",
+        "RCS: Chambéry",
+        "EU VAT number: FR67989123633"
+      ]
+    },
+    {
+      "title": "3. Professional Card",
+      "content": [
+        "Card number: CPI73012025000000029",
+        "Valid until: 05/08/2028",
+        "Issued by: CCI de la Savoie",
+        "Authorised activities: Property and business transactions",
+        "(French Law No. 70-9 of 02/01/1970)"
+      ]
+    },
+    {
+      "title": "4. Legal Representative",
+      "content": [
+        "Last name: ZELENIKA",
+        "First name: MARIO"
+      ]
+    },
+    {
+      "title": "5. Financial Guarantee",
+      "content": [
+        "Status: Does not hold client funds",
+        "Guarantee: No financial guarantee",
+        "In accordance with regulations, the agency does not hold funds on behalf of its clients."
+      ]
+    },
+    {
+      "title": "6. Professional Liability Insurance",
+      "content": [
+        "Insurer: ALLIANZ IARD",
+        "Address: 1 COURS Michelet CS 30051 92076 PARIS LA DEFENSE CEDEX"
+      ]
+    },
+    {
+      "title": "7. Fee Conditions",
+      "content": [
+        "Agency fees are freely set and communicated prior to any commitment.",
+        "The fee schedule is available on request and displayed on our premises.",
+        "No remuneration may be received before the signing of the preliminary sale agreement or lease."
+      ]
+    },
+    {
+      "title": "8. Hosting",
+      "content": [
+        "Name: Netlify",
+        "Website: https://www.netlify.com",
+        "Host contact: Available on the host's website"
+      ]
+    },
+    {
+      "title": "9. Personal Data Protection (GDPR)",
+      "content": [
+        "Data controller: FLEX IMMO",
+        "Purposes: Management of contact requests, property valuations, newsletters, client follow-up",
+        "Legal basis: User consent and legitimate interest",
+        "Recipients: Authorised agency personnel",
+        "Retention period: Maximum 3 years after last contact",
+        "Rights: In accordance with the GDPR, you have rights of access, rectification, erasure, objection, portability and restriction of processing of your personal data.",
+        "Contact: To exercise your rights, contact us at contact@or-estates.com",
+        "Supervisory authority: CNIL - www.cnil.fr",
+        "For more information, please see our full GDPR page and our Privacy Policy."
+      ]
+    },
+    {
+      "title": "10. Intellectual Property",
+      "content": [
+        "The content of this website (text, images, graphics, logos, icons, sounds, software) is the exclusive property of FLEX IMMO, except for trademarks, logos or content belonging to partner companies or third parties.",
+        "Any reproduction, representation, modification, publication or adaptation of all or part of the website elements, by any means or process, is prohibited without prior written authorisation from FLEX IMMO."
+      ]
+    },
+    {
+      "title": "11. Mediation and Dispute Resolution",
+      "content": [
+        "Consumer mediator:",
+        "In the event of a dispute, you may use consumer mediation.",
+        "MEDIMMOCONSO",
+        "1 Avenue du Palais de Justice, 06300 NICE, France",
+        "Phone: 04.93.16.25.20",
+        "Website: www.medimmoconso.fr",
+        "Email: contact@medimmoconso.fr"
+      ]
+    },
+    {
+      "title": "12. Limitation of Liability",
+      "content": [
+        "The information on this website is as accurate as possible and the site is periodically updated, but may contain inaccuracies, omissions or gaps.",
+        "If you notice a gap, error or what appears to be a malfunction, please report it by email to contact@or-estates.com, describing the problem as precisely as possible.",
+        "The publisher cannot be held responsible for the use of information on this site or for any direct or indirect damages resulting therefrom."
+      ]
+    },
+    {
+      "title": "13. Hyperlinks",
+      "content": [
+        "This site may contain hyperlinks to other websites on the Internet. Links to these other resources will take you away from the Or Estates website.",
+        "It is possible to create a link to this site's home page without the express authorisation of the publisher. No prior authorisation or request for information may be required by the publisher from any site wishing to link to the publisher's site."
+      ]
+    },
+    {
+      "title": "14. Applicable Law",
+      "content": [
+        "This website and legal notice are governed by French law. In the event of a dispute, and failing an amicable agreement, the dispute shall be brought before the French courts in accordance with the applicable rules of jurisdiction."
+      ]
+    }
+  ]
+}

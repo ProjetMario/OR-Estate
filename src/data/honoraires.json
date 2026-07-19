@@ -1,0 +1,57 @@
+{
+  "updated": "17/07/2026",
+  "title": "Transaction Fees",
+  "subtitle": "Transparent and adjustable fees based on your price and timeline objectives",
+  "description": "Transparent fees, below market average, for a premium service.",
+  "note": "Fees are payable by the seller (unless otherwise agreed).",
+  "bareme": [
+    { "tranche": "Under €100,000", "honoraires": "€5,000" },
+    { "tranche": "€100,000 and above", "honoraires": "5%" }
+  ],
+  "sections": [
+    {
+      "title": "Adjustable Fees Based on Your Objectives",
+      "content": [
+        "Our fees are adjustable based on the price and sale timeline objectives defined together. A personalised approach to meet your specific needs.",
+        "Fees negotiable depending on the project."
+      ]
+    },
+    {
+      "title": "Fee Schedule (incl. VAT)",
+      "content": [
+        "• Under €100,000: €5,000 (flat fee)",
+        "• €100,000 and above: 5%",
+        "",
+        "Schedule adjustable based on objectives defined together (price & sale timeline).",
+        "Fees are payable by the seller (unless otherwise agreed)."
+      ]
+    },
+    {
+      "title": "Full Transparency",
+      "content": [
+        "Clearly displayed fees, with no surprises or hidden charges."
+      ]
+    },
+    {
+      "title": "Below Market Rate",
+      "content": [
+        "Our fees are below the market average."
+      ]
+    },
+    {
+      "title": "Adjustable",
+      "content": [
+        "Tailored to your price and timeline objectives."
+      ]
+    },
+    {
+      "title": "General Conditions",
+      "content": [
+        "Agency fees are freely set and communicated prior to any commitment.",
+        "The fee schedule is available on request.",
+        "No remuneration may be received before the signing of the preliminary sale agreement or lease.",
+        "In accordance with the Hoguet Law (French Law No. 70-9 of 02/01/1970), fees are expressed as a percentage of the sale price, inclusive of all taxes."
+      ]
+    }
+  ]
+}

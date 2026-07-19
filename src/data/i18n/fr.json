@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "properties": "Propriétés",
+    "about": "À propos",
+    "services": "Services",
+    "magazine": "Magazine",
+    "contact": "Contact",
+    "sell": "Vendre",
+    "buyers": "Acheteurs"
+  },
+  "hero": {
+    "title": "Propriétés d'Exception.",
+    "titleItalic": "L'Art de Vivre à la Française.",
+    "subtitle": "Une sélection des plus belles résidences pour une clientèle exigeante",
+    "ctaPrimary": "Voir les propriétés",
+    "ctaSecondary": "Estimer mon bien",
+    "scroll": "Défiler"
+  },
+  "sections": {
+    "featuredProperties": "Propriétés en vedette",
+    "featuredTitle": "Notre sélection de résidences d'exception",
+    "whyUs": "Pourquoi Or Estates",
+    "whyUsTitle": "L'art de l'immobilier d'exception",
+    "magazine": "Magazine",
+    "magazineTitle": "Inspirations & Analyses",
+    "testimonials": "Témoignages clients",
+    "stayInformed": "Restez informé",
+    "newsletter": "Recevez nos alertes propriétés exclusives",
+    "newsletterDesc": "Soyez le premier à découvrir des biens d'exception avant leur mise sur le marché.",
+    "subscribe": "S'abonner"
+  },
+  "properties": {
+    "pageLabel": "Notre portfolio",
+    "pageTitle": "Propriétés d'exception",
+    "pageDesc": "Une sélection de résidences parmi les plus belles au monde, choisies pour leur caractère unique et leur qualité exceptionnelle.",
+    "filterAll": "Tous",
+    "discover": "Découvrir",
+    "viewAll": "Voir toutes les propriétés",
+    "beds": "chambres",
+    "baths": "salles de bain"
+  },
+  "about": {
+    "label": "À propos",
+    "philosophy": "Notre philosophie",
+    "journey": "Notre parcours",
+    "journeyTitle": "Un héritage d'excellence",
+    "team": "L'équipe"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Parlons de votre projet.",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "subject": "Sujet",
+    "message": "Message",
+    "send": "Envoyer",
+    "subjects": {
+      "buying": "Acquisition immobilière",
+      "selling": "Vendre un bien",
+      "valuation": "Estimation",
+      "management": "Gestion locative",
+      "other": "Autre"
+    }
+  },
+  "sell": {
+    "label": "Vendre avec nous",
+    "title": "Confiez-nous votre bien d'exception",
+    "process": "Notre processus",
+    "processTitle": "Une approche raffinée de la vente",
+    "valuation": "Demander une estimation"
+  },
+  "buyers": {
+    "label": "Pour les acheteurs",
+    "title": "Trouvez votre bien d'exception",
+    "howItWorks": "Comment ça fonctionne",
+    "howItWorksTitle": "Votre parcours d'acquisition",
+    "advantages": "Avantages acheteurs",
+    "advantagesTitle": "Pourquoi les acheteurs choisissent Or Estates"
+  },
+  "services": {
+    "label": "Nos services",
+    "approach": "Notre approche",
+    "approachTitle": "Discrétion, expertise et dévouement",
+    "consultation": "Prendre rendez-vous"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "copyright": "© 2024 Or Estates. Tous droits réservés."
+  },
+  "common": {
+    "readMore": "Lire la suite",
+    "viewAll": "Tout voir",
+    "getInTouch": "Nous contacter",
+    "learnMore": "En savoir plus"
+  }
+}

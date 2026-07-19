@@ -1,0 +1,99 @@
+{
+  "nav": {
+    "properties": "Properties",
+    "about": "About",
+    "services": "Services",
+    "magazine": "Magazine",
+    "contact": "Contact",
+    "sell": "Sell",
+    "buyers": "Buyers"
+  },
+  "hero": {
+    "title": "Exceptional Properties.",
+    "titleItalic": "French Art of Living.",
+    "subtitle": "Curating the world's finest residences for discerning clients",
+    "ctaPrimary": "View Properties",
+    "ctaSecondary": "Estimate My Property",
+    "scroll": "Scroll"
+  },
+  "sections": {
+    "featuredProperties": "Featured Properties",
+    "featuredTitle": "Our selection of exceptional residences",
+    "whyUs": "Why Or Estates",
+    "whyUsTitle": "The art of exceptional real estate",
+    "magazine": "Magazine",
+    "magazineTitle": "Insights & Inspiration",
+    "testimonials": "Client Testimonials",
+    "stayInformed": "Stay Informed",
+    "newsletter": "Receive our exclusive property alerts",
+    "newsletterDesc": "Be the first to discover exceptional properties before they reach the market.",
+    "subscribe": "Subscribe"
+  },
+  "properties": {
+    "pageLabel": "Our Portfolio",
+    "pageTitle": "Exceptional Properties",
+    "pageDesc": "A curated selection of the world's finest residences, each chosen for its unique character and exceptional quality.",
+    "filterAll": "All",
+    "discover": "Discover",
+    "viewAll": "View All Properties",
+    "beds": "beds",
+    "baths": "baths"
+  },
+  "about": {
+    "label": "About Us",
+    "philosophy": "Our Philosophy",
+    "journey": "Our Journey",
+    "journeyTitle": "A Legacy of Excellence",
+    "team": "The Team"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's discuss your project.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "phone": "Phone",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "subjects": {
+      "buying": "Property Acquisition",
+      "selling": "Selling a Property",
+      "valuation": "Property Valuation",
+      "management": "Property Management",
+      "other": "Other"
+    }
+  },
+  "sell": {
+    "label": "Sell With Us",
+    "title": "Entrust us with your exceptional property",
+    "process": "Our Process",
+    "processTitle": "A refined approach to selling",
+    "valuation": "Request a Valuation"
+  },
+  "buyers": {
+    "label": "For Buyers",
+    "title": "Find your exceptional property",
+    "howItWorks": "How It Works",
+    "howItWorksTitle": "Your acquisition journey",
+    "advantages": "Buyer Advantages",
+    "advantagesTitle": "Why buyers choose Or Estates"
+  },
+  "services": {
+    "label": "Our Services",
+    "approach": "Our Approach",
+    "approachTitle": "Discretion, expertise, and dedication",
+    "consultation": "Schedule a Consultation"
+  },
+  "footer": {
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "copyright": "© 2024 Or Estates. All rights reserved."
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "getInTouch": "Get in Touch",
+    "learnMore": "Learn More"
+  }
+}

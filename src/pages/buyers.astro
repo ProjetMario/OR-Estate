@@ -1,0 +1,111 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import { MotionWrapper, MotionChild } from "../components/utils/MotionWrapper.jsx";
+import Cta from "../components/global/Cta.jsx";
+import ctaData from "../data/cta.json";
+---
+
+<BaseLayout>
+  <BaseHead title="Buyers" />
+
+  <!-- Hero -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-16 md:pt-40 md:pb-20">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">For Buyers</span>
+    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-normal text-[#1A1A1A] leading-tight max-w-3xl">
+      Find your exceptional property
+    </h1>
+    <p class="mt-6 text-base font-light text-gray-500 leading-relaxed max-w-2xl">
+      Whether you seek a primary residence, a vacation retreat, or an investment opportunity, our team delivers a highly personalized search experience.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 mt-10">
+      <a href="/properties" class="btn-primary">Browse Properties</a>
+      <a href="/contact" class="btn-outline">Contact an Advisor</a>
+    </div>
+  </section>
+
+  <!-- Full-width image -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pb-16">
+    <div class="w-full aspect-[21/9] overflow-hidden">
+      <img
+        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80"
+        alt="Luxury interior"
+        class="w-full h-full object-cover"
+      />
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 section-padding">
+    <div class="mb-14">
+      <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">How It Works</span>
+      <h2 class="font-heading text-3xl md:text-4xl font-normal text-[#1A1A1A]">Your acquisition journey</h2>
+    </div>
+
+    <MotionWrapper type="fade-up" isContainer className="grid grid-cols-1 md:grid-cols-3 gap-px bg-[#E8E5E0]" client:load>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">01</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Discovery</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">We listen to understand your criteria, lifestyle, and aspirations to define the perfect property profile.</p>
+      </MotionChild>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">02</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Curation</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Access exclusive on and off-market properties matched to your exact requirements. Private viewings arranged at your convenience.</p>
+      </MotionChild>
+      <MotionChild className="flex flex-col gap-3 bg-[#FAFAF8] p-8 md:p-10">
+        <span class="text-[11px] text-[#C7A66A] font-medium tracking-widest">03</span>
+        <h3 class="text-base font-medium text-[#1A1A1A]">Acquisition</h3>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">Expert negotiation, legal coordination, and comprehensive due diligence to secure your property with confidence.</p>
+      </MotionChild>
+    </MotionWrapper>
+  </section>
+
+  <!-- Benefits -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 section-padding">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 md:gap-20">
+      <MotionWrapper type="fade-up" className="flex flex-col gap-6" client:load>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium">Buyer Advantages</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-normal text-[#1A1A1A] leading-tight">
+          Why buyers choose Or Estates
+        </h2>
+        <p class="text-sm font-light text-gray-500 leading-relaxed">
+          Our buyer representation service goes beyond traditional property search. We provide a complete ecosystem of support to ensure your acquisition is seamless, well-informed, and perfectly aligned with your vision.
+        </p>
+      </MotionWrapper>
+
+      <MotionWrapper type="fade-up" isContainer className="flex flex-col gap-6" client:load>
+        <MotionChild className="flex gap-4 items-start border-b border-[#E8E5E0] pb-6">
+          <span class="text-[#C7A66A] font-heading text-2xl">—</span>
+          <div>
+            <h3 class="text-sm font-medium text-[#1A1A1A] mb-1">Off-Market Access</h3>
+            <p class="text-sm font-light text-gray-500">92% of our finest properties never reach public listings.</p>
+          </div>
+        </MotionChild>
+        <MotionChild className="flex gap-4 items-start border-b border-[#E8E5E0] pb-6">
+          <span class="text-[#C7A66A] font-heading text-2xl">—</span>
+          <div>
+            <h3 class="text-sm font-medium text-[#1A1A1A] mb-1">Independent Advice</h3>
+            <p class="text-sm font-light text-gray-500">We represent your interests exclusively, never the seller's.</p>
+          </div>
+        </MotionChild>
+        <MotionChild className="flex gap-4 items-start border-b border-[#E8E5E0] pb-6">
+          <span class="text-[#C7A66A] font-heading text-2xl">—</span>
+          <div>
+            <h3 class="text-sm font-medium text-[#1A1A1A] mb-1">Full Concierge</h3>
+            <p class="text-sm font-light text-gray-500">From legal support to renovation management and relocation services.</p>
+          </div>
+        </MotionChild>
+        <MotionChild className="flex gap-4 items-start">
+          <span class="text-[#C7A66A] font-heading text-2xl">—</span>
+          <div>
+            <h3 class="text-sm font-medium text-[#1A1A1A] mb-1">International Expertise</h3>
+            <p class="text-sm font-light text-gray-500">Cross-border transaction support in 12 countries.</p>
+          </div>
+        </MotionChild>
+      </MotionWrapper>
+    </div>
+  </section>
+
+  <Cta data={ctaData} client:load />
+</BaseLayout>

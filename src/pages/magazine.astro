@@ -1,0 +1,36 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import MagazineCard from "../components/cards/MagazineCard.jsx";
+import { MotionWrapper } from "../components/utils/MotionWrapper.jsx";
+import Cta from "../components/global/Cta.jsx";
+
+import magazineData from "../data/magazine.json";
+import ctaData from "../data/cta.json";
+---
+
+<BaseLayout>
+  <BaseHead title="Magazine" />
+
+  <!-- Page Header -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-16 md:pt-40 md:pb-20">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">Magazine</span>
+    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-normal text-[#1A1A1A] leading-tight max-w-3xl">
+      Insights & Inspiration
+    </h1>
+    <p class="mt-6 text-base font-light text-gray-500 leading-relaxed max-w-2xl">
+      Market analysis, lifestyle features, and architectural insights from the world of luxury real estate.
+    </p>
+  </section>
+
+  <!-- Articles Grid -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pb-20">
+    <MotionWrapper type="fade-up" isContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10" client:load>
+      {magazineData.map((article) => (
+        <MagazineCard article={article} client:load />
+      ))}
+    </MotionWrapper>
+  </section>
+
+  <Cta data={ctaData} client:load />
+</BaseLayout>

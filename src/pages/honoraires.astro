@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import TwoColumnLayout from "../components/TwoColumnLayout.jsx";
+
+import data from "../data/honoraires.json";
+---
+
+<BaseLayout>
+  <BaseHead title="Honoraires de Transaction" />
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-8 md:pt-40 md:pb-12">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Fees</span>
+    <h1 class="font-heading text-4xl md:text-5xl font-normal text-[#1A1A1A]">{data.title}</h1>
+    <p class="mt-4 text-sm font-light text-gray-500 max-w-xl">{data.description}</p>
+    <p class="mt-3 text-xs text-gray-400 font-light">Last updated: {data.updated}</p>
+  </section>
+
+  <!-- Barème table -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pb-12">
+    <div class="max-w-2xl">
+      <h2 class="font-heading text-2xl md:text-3xl font-normal text-[#1A1A1A] mb-6">Fee Schedule (incl. VAT)</h2>
+      <table class="w-full border-collapse text-sm">
+        <thead>
+          <tr class="border-b border-[#1A1A1A]">
+            <th class="text-left py-3 font-medium text-[#1A1A1A]">Property Price</th>
+            <th class="text-right py-3 font-medium text-[#1A1A1A]">Fees (incl. VAT)</th>
+          </tr>
+        </thead>
+        <tbody>
+          {data.bareme.map((row) => (
+            <tr class="border-b border-[#E8E5E0]">
+              <td class="py-4 font-light text-gray-500">{row.tranche}</td>
+              <td class="py-4 text-right font-medium text-[#C7A66A]">{row.honoraires}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p class="mt-4 text-xs text-gray-400 font-light">{data.note}</p>
+    </div>
+  </section>
+
+  <TwoColumnLayout
+    data={{
+      sections: data.sections,
+      updated: data.updated,
+    }}
+    client:load
+  />
+</BaseLayout>

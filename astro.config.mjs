@@ -7,7 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://dyson-template.com",
+  site: "https://or-estates.com",
   devToolbar: {
     enabled: false,
   },

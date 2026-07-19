@@ -1,0 +1,170 @@
+[
+  {
+    "id": "1",
+    "slug": "villa-saint-tropez",
+    "title": "Villa Contemporaine Saint-Tropez",
+    "city": "Saint-Tropez",
+    "country": "France",
+    "price": 12500000,
+    "priceFormatted": "€12,500,000",
+    "surface": 450,
+    "surfaceFormatted": "450 m²",
+    "bedrooms": 6,
+    "bathrooms": 5,
+    "type": "Villa",
+    "image": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80"
+    ],
+    "description": "An exceptional contemporary villa overlooking the bay of Saint-Tropez, featuring infinity pool, landscaped gardens, and panoramic sea views.",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "slug": "penthouse-paris-16",
+    "title": "Penthouse Trocadéro",
+    "city": "Paris 16ème",
+    "country": "France",
+    "price": 18900000,
+    "priceFormatted": "€18,900,000",
+    "surface": 380,
+    "surfaceFormatted": "380 m²",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "type": "Penthouse",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1200&q=80"
+    ],
+    "description": "Rare penthouse with direct Eiffel Tower views, private rooftop terrace, and refined Haussmannian finishes in the most prestigious Parisian arrondissement.",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "slug": "chateau-loire-valley",
+    "title": "Château Renaissance",
+    "city": "Loire Valley",
+    "country": "France",
+    "price": 8700000,
+    "priceFormatted": "€8,700,000",
+    "surface": 1200,
+    "surfaceFormatted": "1,200 m²",
+    "bedrooms": 12,
+    "bathrooms": 8,
+    "type": "Château",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80"
+    ],
+    "description": "A stunning Renaissance château set within 30 hectares of parkland, featuring period details, chapel, and restored orangery.",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "slug": "apartment-monaco",
+    "title": "Appartement Vue Mer Monaco",
+    "city": "Monte-Carlo",
+    "country": "Monaco",
+    "price": 32000000,
+    "priceFormatted": "€32,000,000",
+    "surface": 520,
+    "surfaceFormatted": "520 m²",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "type": "Apartment",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80"
+    ],
+    "description": "Ultra-premium apartment in Monte-Carlo with floor-to-ceiling windows, private cinema, and uninterrupted Mediterranean sea views.",
+    "featured": true
+  },
+  {
+    "id": "5",
+    "slug": "mas-provencal",
+    "title": "Mas Provençal Authentique",
+    "city": "Gordes",
+    "country": "France",
+    "price": 5200000,
+    "priceFormatted": "€5,200,000",
+    "surface": 350,
+    "surfaceFormatted": "350 m²",
+    "bedrooms": 7,
+    "bathrooms": 5,
+    "type": "Mas",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=80"
+    ],
+    "description": "Authentic Provençal mas with lavender fields, heated pool, and breathtaking views of the Luberon valley.",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "slug": "chalet-megeve",
+    "title": "Chalet de Luxe Megève",
+    "city": "Megève",
+    "country": "France",
+    "price": 15800000,
+    "priceFormatted": "€15,800,000",
+    "surface": 600,
+    "surfaceFormatted": "600 m²",
+    "bedrooms": 8,
+    "bathrooms": 7,
+    "type": "Chalet",
+    "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80"
+    ],
+    "description": "Ski-in/ski-out luxury chalet with spa, indoor pool, and panoramic Alpine views. Designed with noble materials and ultimate comfort.",
+    "featured": false
+  },
+  {
+    "id": "7",
+    "slug": "villa-cap-ferrat",
+    "title": "Villa Belle Époque Cap-Ferrat",
+    "city": "Saint-Jean-Cap-Ferrat",
+    "country": "France",
+    "price": 45000000,
+    "priceFormatted": "€45,000,000",
+    "surface": 800,
+    "surfaceFormatted": "800 m²",
+    "bedrooms": 10,
+    "bathrooms": 8,
+    "type": "Villa",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=80",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80"
+    ],
+    "description": "Legendary Belle Époque villa on the most exclusive cape in the French Riviera. Direct sea access, helipad, and 2 hectares of manicured gardens.",
+    "featured": true
+  },
+  {
+    "id": "8",
+    "slug": "loft-marais-paris",
+    "title": "Loft d'Exception Le Marais",
+    "city": "Paris 3ème",
+    "country": "France",
+    "price": 6400000,
+    "priceFormatted": "€6,400,000",
+    "surface": 280,
+    "surfaceFormatted": "280 m²",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "type": "Loft",
+    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80"
+    ],
+    "description": "A spectacular converted loft in the heart of Le Marais, combining industrial heritage with contemporary luxury finishes and a private courtyard.",
+    "featured": false
+  }
+]

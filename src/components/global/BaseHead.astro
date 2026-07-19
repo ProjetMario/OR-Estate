@@ -1,7 +1,7 @@
 ---
 import "../../styles/global.css";
 const { title } = Astro.props;
-const pageTitle = title ? `dyson™ — ${title}` : "dyson™";
+const pageTitle = title ? `Or Estates — ${title}` : "Or Estates | Exceptional Properties";
 ---
 
 <meta charset="UTF-8" />
@@ -11,10 +11,10 @@ const pageTitle = title ? `dyson™ — ${title}` : "dyson™";
 <title>{pageTitle}</title>
 <meta
   name="description"
-  content="A brief description of your website content."
+  content="Or Estates — Luxury real estate agency specializing in exceptional properties. French art of living, curated selection of premium residences worldwide."
 />
-<meta name="keywords" content="keyword1, keyword2, keyword3" />
-<meta name="author" content="Your Name or Company Name" />
+<meta name="keywords" content="luxury real estate, premium properties, French art of living, exceptional homes, Or Estates" />
+<meta name="author" content="Or Estates" />
 
 <!-- Favicons -->
 <link rel="icon" href="/favicon.png" />
@@ -32,32 +32,32 @@ const pageTitle = title ? `dyson™ — ${title}` : "dyson™";
 
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.yourwebsite.com/" />
-<meta property="og:title" content="Your Website Title" />
+<meta property="og:url" content="https://or-estates.com/" />
+<meta property="og:title" content="Or Estates — Exceptional Properties" />
 <meta
   property="og:description"
-  content="A brief description of your website content."
+  content="Luxury real estate agency specializing in exceptional properties. French art of living."
 />
 <meta
   property="og:image"
-  content="/thumbnail-dyson.jpg"
+  content="/og-image.jpg"
 />
 
 <!-- Twitter -->
 <meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content="https://www.yourwebsite.com/" />
-<meta property="twitter:title" content="Your Website Title" />
+<meta property="twitter:url" content="https://or-estates.com/" />
+<meta property="twitter:title" content="Or Estates — Exceptional Properties" />
 <meta
   property="twitter:description"
-  content="A brief description of your website content."
+  content="Luxury real estate agency specializing in exceptional properties. French art of living."
 />
 <meta
   property="twitter:image"
-  content="/thumbnail-dyson.jpg"
+  content="/og-image.jpg"
 />
 
 <!-- Canonical URL -->
-<link rel="canonical" href="https://www.yourwebsite.com/" />
+<link rel="canonical" href="https://or-estates.com/" />
 
 <!-- Additional SEO -->
 <meta name="robots" content="index, follow" />
@@ -65,18 +65,17 @@ const pageTitle = title ? `dyson™ — ${title}` : "dyson™";
 
 <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
 
-<!-- Apple Touch Icon (already included in favicons, but keeping for backwards compatibility) -->
+<!-- Apple Touch Icon -->
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
 <!-- Theme Color for Mobile Browsers -->
-<meta name="theme-color" content="#ffffff" />
+<meta name="theme-color" content="#FAFAF8" />
 
 <!-- For IE -->
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-<!--
-https://rsms.me/inter/
--->
-<link rel="preconnect" href="https://rsms.me/" />
-<link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
+<!-- Google Fonts: Playfair Display + Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 

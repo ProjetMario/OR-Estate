@@ -1,9 +1,10 @@
 {
-  "title": "Dyson",
+  "title": "Or Estates",
   "links": [
-    { "label": "Products", "href": "/products" },
-    { "label": "Journal", "href": "/journal" },
+    { "label": "Properties", "href": "/properties" },
     { "label": "About", "href": "/about" },
+    { "label": "Services", "href": "/services" },
+    { "label": "Magazine", "href": "/magazine" },
     { "label": "Contact", "href": "/contact" }
   ]
 }

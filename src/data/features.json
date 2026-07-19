@@ -1,36 +1,36 @@
 {
-  "label": "Why Dyson",
-  "title": "Engineering that goes further",
+  "label": "Why Or Estates",
+  "title": "The art of exceptional real estate",
   "items": [
     {
-      "icon": "⚙️",
-      "title": "Precision Engineering",
-      "description": "Every component is designed to exacting standards, with tolerances measured in microns."
+      "icon": "",
+      "title": "Exclusive Portfolio",
+      "description": "A carefully curated selection of the world's most extraordinary properties, each chosen for its unique character and investment potential."
     },
     {
-      "icon": "🌀",
-      "title": "Cyclone Technology",
-      "description": "Patented multi-cyclone separation captures fine dust and allergens that others miss."
+      "icon": "",
+      "title": "Bespoke Service",
+      "description": "A dedicated advisor for every client — understanding your vision and delivering a personalized search with absolute discretion."
     },
     {
-      "icon": "🔋",
-      "title": "Long-Run Battery",
-      "description": "Intelligent power management extends runtime without sacrificing suction performance."
+      "icon": "",
+      "title": "Global Network",
+      "description": "Privileged access to off-market properties through our extensive network of trusted partners across 12 cities worldwide."
     },
     {
-      "icon": "🌿",
-      "title": "HEPA Filtration",
-      "description": "Captures 99.97% of particles as small as 0.3 microns — expelling cleaner air."
+      "icon": "",
+      "title": "Market Expertise",
+      "description": "Deep knowledge of luxury real estate markets with precise valuations backed by data and decades of experience."
     },
     {
-      "icon": "📡",
-      "title": "Smart Connectivity",
-      "description": "Wi-Fi and app-enabled products that learn your habits and adapt automatically."
+      "icon": "",
+      "title": "End-to-End Support",
+      "description": "From initial search to closing and beyond — legal, financial, and renovation support at every step of your journey."
     },
     {
-      "icon": "🔧",
-      "title": "Modular Design",
-      "description": "Tools and accessories that click together intuitively, built to outlast the rest."
+      "icon": "",
+      "title": "Legacy & Trust",
+      "description": "Built on relationships, not transactions. 98% of our clients come from referrals, reflecting the trust we've earned."
     }
   ]
 }

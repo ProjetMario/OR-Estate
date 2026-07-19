@@ -1,9 +1,41 @@
-[
-  {
-    "name": "James Dyson",
-    "title": "Founder",
-    "handle": "@dyson",
-    "image": "/images/img9.png",
-    "description": "British inventor, industrial designer, and entrepreneur. Best known for founding Dyson Ltd. Revolutionized household appliances with innovative vacuum cleaner designs and commitment to engineering excellence."
+{
+  "hero": {
+    "title": "The Art of Exceptional Real Estate",
+    "subtitle": "Since 2010, Or Estates has been the trusted partner of discerning clients seeking extraordinary properties. We combine deep market expertise with the French art of living.",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80"
+  },
+  "philosophy": {
+    "title": "Our Philosophy",
+    "description": "We believe that finding an exceptional home is a deeply personal journey. Every property tells a story, and every client deserves a partner who listens, understands, and delivers with unwavering discretion and dedication.",
+    "values": [
+      {
+        "title": "Discretion",
+        "description": "Absolute confidentiality in every interaction. Your trust is our most valued asset."
+      },
+      {
+        "title": "Excellence",
+        "description": "An uncompromising pursuit of quality in every property we represent and every service we deliver."
+      },
+      {
+        "title": "Heritage",
+        "description": "Deep respect for architectural legacy and the stories that make each property unique."
+      },
+      {
+        "title": "Vision",
+        "description": "Forward-thinking guidance that protects and grows your real estate legacy for generations."
+      }
+    ]
+  },
+  "timeline": [
+    { "year": "2010", "title": "Foundation", "description": "Or Estates founded in Paris with a vision to redefine luxury real estate." },
+    { "year": "2013", "title": "Côte d'Azur", "description": "Expansion to the French Riviera, establishing our presence in Saint-Tropez and Cap-Ferrat." },
+    { "year": "2015", "title": "International", "description": "Opening of Monaco and London offices, serving a global clientele." },
+    { "year": "2018", "title": "€1B Milestone", "description": "Surpassing one billion euros in cumulative property transactions." },
+    { "year": "2021", "title": "Digital Innovation", "description": "Launch of virtual property experiences and AI-powered market analysis." },
+    { "year": "2024", "title": "New Horizons", "description": "Expansion into Alpine luxury markets and sustainable heritage properties." }
+  ],
+  "team": {
+    "title": "Our Team",
+    "description": "A team of 35 experienced professionals — former architects, art historians, financial advisors, and hospitality experts — united by a passion for exceptional properties."
   }
-]
+}

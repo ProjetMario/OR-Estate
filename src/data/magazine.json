@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "slug": "art-of-french-living",
+    "title": "The Art of French Living: What Makes a Home Extraordinary",
+    "excerpt": "Exploring the philosophy behind France's most coveted residences and the design principles that elevate a property from luxury to legendary.",
+    "category": "Lifestyle",
+    "date": "2024-03-15",
+    "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=80",
+    "author": "Marie-Claire Duval"
+  },
+  {
+    "id": "2",
+    "slug": "investment-french-riviera-2024",
+    "title": "French Riviera 2024: The Investment Outlook",
+    "excerpt": "Market analysis and emerging opportunities along the Côte d'Azur, from established hotspots to the next sought-after enclaves.",
+    "category": "Market Insights",
+    "date": "2024-02-28",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80",
+    "author": "Philippe Moreau"
+  },
+  {
+    "id": "3",
+    "slug": "restoration-chateaux",
+    "title": "Restoring Grandeur: The Renaissance of French Châteaux",
+    "excerpt": "How visionary owners are breathing new life into France's architectural heritage while preserving centuries of history.",
+    "category": "Heritage",
+    "date": "2024-02-10",
+    "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80",
+    "author": "Antoine Lefèvre"
+  },
+  {
+    "id": "4",
+    "slug": "sustainable-luxury",
+    "title": "Sustainable Luxury: The Future of Premium Real Estate",
+    "excerpt": "How the world's most prestigious properties are embracing sustainability without compromising on comfort or aesthetics.",
+    "category": "Architecture",
+    "date": "2024-01-20",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80",
+    "author": "Isabelle Martin"
+  },
+  {
+    "id": "5",
+    "slug": "parisian-haussmann-guide",
+    "title": "The Definitive Guide to Haussmannian Apartments",
+    "excerpt": "Understanding the architectural codes, the best addresses, and what to look for when acquiring a piece of Parisian history.",
+    "category": "Architecture",
+    "date": "2024-01-05",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200&q=80",
+    "author": "Marie-Claire Duval"
+  },
+  {
+    "id": "6",
+    "slug": "alpine-retreats",
+    "title": "Alpine Retreats: Where Luxury Meets Nature",
+    "excerpt": "A curated look at the most exclusive mountain properties, from Megève to Verbier, and the lifestyle they offer year-round.",
+    "category": "Lifestyle",
+    "date": "2023-12-18",
+    "image": "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=1200&q=80",
+    "author": "Philippe Moreau"
+  }
+]

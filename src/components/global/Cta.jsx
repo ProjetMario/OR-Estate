@@ -1,45 +1,44 @@
 import { MotionWrapper } from "../utils/MotionWrapper.jsx";
 
 export default function Cta({ data = {} }) {
-  const { label, title, placeholder, button, count, avatars = [], note } = data;
+  const { label, title, description, placeholder, button, count, note } = data;
 
   return (
-    <MotionWrapper type="fade-up" className="w-full grotesque-font py-30" as="section">
-      <div className="max-w-8xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10">
-        <hr className="mb-6 border-t border-gray-200" />
-        <div className="grid items-center gap-4">
-          <div className="flex flex-col items-start md:items-end w-full">
-            <h2 className="text-3xl md:text-5xl font-light grotesque-font text-right mb-4">
-              {title}
-            </h2>
-            <form method="POST" action="/api/subscribe" className="flex w-full max-w-md mb-2">
-              <input
-                type="email"
-                placeholder={placeholder}
-                className="flex-1 px-4 py-2 border border-gray-300 rounded-l focus:outline-none"
-                required
-              />
-              <button
-                type="submit"
-                className="px-6 py-2 bg-black text-white rounded-r font-semibold hover:bg-gray-900 transition"
-              >
-                {button}
-              </button>
-            </form>
-            <div className="flex items-center space-x-2 text-sm text-gray-700">
-              <span>{count} {note}</span>
-              <div className="flex -space-x-2">
-                {avatars.map((avatar, idx) => (
-                  <img
-                    key={idx}
-                    src={avatar}
-                    alt={`User ${idx + 1}`}
-                    className="w-7 h-7 rounded-full border-2 border-white"
-                  />
-                ))}
-              </div>
-            </div>
-          </div>
+    <MotionWrapper type="fade-up" className="w-full section-padding" as="section">
+      <div className="max-w-7xl mx-auto px-6 md:px-10">
+        <div className="bg-[#1A1A1A] px-8 py-16 md:px-16 md:py-20 flex flex-col items-center text-center">
+          {label && (
+            <span className="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">
+              {label}
+            </span>
+          )}
+          <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-normal text-white mb-4 max-w-2xl">
+            {title}
+          </h2>
+          {description && (
+            <p className="text-sm font-light text-white/60 mb-8 max-w-md">
+              {description}
+            </p>
+          )}
+          <form method="POST" action="/api/subscribe" className="flex flex-col sm:flex-row w-full max-w-md gap-3 mb-4">
+            <input
+              type="email"
+              placeholder={placeholder}
+              className="flex-1 px-5 py-3.5 bg-white/10 border border-white/20 text-white text-sm font-light placeholder:text-white/40 focus:outline-none focus:border-[#C7A66A] transition-colors"
+              required
+            />
+            <button
+              type="submit"
+              className="px-8 py-3.5 bg-[#C7A66A] text-white text-xs font-medium uppercase tracking-widest hover:bg-[#A8884F] transition-colors duration-300"
+            >
+              {button}
+            </button>
+          </form>
+          {count && note && (
+            <span className="text-xs text-white/40 font-light">
+              {count} {note}
+            </span>
+          )}
         </div>
       </div>
     </MotionWrapper>

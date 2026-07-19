@@ -1,0 +1,32 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import PropertyGrid from "../components/cards/PropertyGrid.jsx";
+
+import propertiesData from "../data/properties.json";
+---
+
+<BaseLayout>
+  <BaseHead title="Properties" />
+
+  <!-- Page Header -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-12 md:pt-40 md:pb-16">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Our Portfolio</span>
+    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-normal text-[#1A1A1A] leading-tight">Exceptional Properties</h1>
+    <p class="mt-4 text-sm font-light text-gray-500 max-w-lg">A curated selection of the world's finest residences, each chosen for its unique character and exceptional quality.</p>
+  </section>
+
+  <!-- Filter placeholder for future implementation -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pb-8">
+    <div class="flex flex-wrap gap-3 border-b border-[#E8E5E0] pb-6">
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest bg-[#1A1A1A] text-white">All</button>
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">Villa</button>
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">Apartment</button>
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">Château</button>
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">Chalet</button>
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">Penthouse</button>
+    </div>
+  </section>
+
+  <PropertyGrid properties={propertiesData} client:load />
+</BaseLayout>

@@ -1,0 +1,42 @@
+{
+  "label": "Our Services",
+  "title": "A complete suite of luxury real estate services",
+  "items": [
+    {
+      "id": "buying",
+      "title": "Property Acquisition",
+      "description": "Access to exclusive on and off-market properties. We search, negotiate, and secure exceptional residences tailored to your exact requirements.",
+      "icon": "search"
+    },
+    {
+      "id": "selling",
+      "title": "Property Sales",
+      "description": "Strategic marketing, professional photography, and targeted exposure to qualified buyers worldwide. Maximum value, minimum time on market.",
+      "icon": "key"
+    },
+    {
+      "id": "management",
+      "title": "Property Management",
+      "description": "Full concierge management for your luxury properties — maintenance, staffing, rentals, and seasonal preparation handled with care.",
+      "icon": "home"
+    },
+    {
+      "id": "investment",
+      "title": "Investment Advisory",
+      "description": "Data-driven market analysis and strategic guidance for building a high-performing luxury property portfolio across prime locations.",
+      "icon": "chart"
+    },
+    {
+      "id": "relocation",
+      "title": "Relocation Services",
+      "description": "Seamless international relocation support — from visa coordination to school enrollment, interior design, and settling-in assistance.",
+      "icon": "globe"
+    },
+    {
+      "id": "concierge",
+      "title": "Lifestyle Concierge",
+      "description": "Beyond real estate — private chef recommendations, yacht charters, event planning, and exclusive access to the finest experiences.",
+      "icon": "star"
+    }
+  ]
+}

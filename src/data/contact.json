@@ -1,10 +1,11 @@
 {
-  "label": "Get in touch",
-  "title": "We'd love to hear from you.",
-  "description": "Whether you have a question about a product, need support, or just want to say hello — our team is here.",
+  "label": "Contact",
+  "title": "Let's discuss your project.",
+  "description": "Whether you're looking to acquire an exceptional property or entrust us with the sale of yours, our team is at your service.",
   "details": [
-    { "label": "Email", "value": "support@dyson.com" },
-    { "label": "Phone", "value": "+44 (0) 800 345 7788" },
-    { "label": "Hours", "value": "Mon – Fri, 8am – 8pm GMT" }
+    { "label": "Address", "value": "48 Avenue Montaigne, 75008 Paris" },
+    { "label": "Email", "value": "contact@or-estates.com" },
+    { "label": "Phone", "value": "+33 1 42 56 78 90" },
+    { "label": "Hours", "value": "Mon – Fri, 9am – 7pm CET" }
   ]
 }

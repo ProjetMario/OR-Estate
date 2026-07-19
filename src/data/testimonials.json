@@ -1,20 +1,20 @@
 {
-  "label": "Customer Stories",
+  "label": "Client Testimonials",
   "items": [
     {
-      "quote": "I've owned Dyson products for over a decade. The engineering consistency across generations is remarkable — they just keep getting better.",
-      "name": "Sarah M.",
-      "role": "Interior Designer, London"
+      "quote": "Or Estates found us a property that wasn't even on the market. Their network and discretion are unmatched. A truly white-glove experience from start to finish.",
+      "name": "Laurent & Sophie D.",
+      "role": "Private Collectors, Paris"
     },
     {
-      "quote": "The suction power is unreal. I switched from a legacy brand and there's no comparison. This machine makes cleaning feel effortless.",
-      "name": "James K.",
-      "role": "Homeowner, New York"
+      "quote": "We relocated from London to the Côte d'Azur. The team handled everything — from finding the perfect villa to furnishing it. Impeccable service.",
+      "name": "James W.",
+      "role": "CEO, London"
     },
     {
-      "quote": "As someone with severe allergies, the HEPA filtration has genuinely changed my quality of life. The air in my flat feels noticeably cleaner.",
-      "name": "Priya N.",
-      "role": "Architect, Singapore"
+      "quote": "Selling our family château was deeply personal. Or Estates understood the emotional weight and found buyers who truly appreciate its heritage.",
+      "name": "Comtesse de Beaumont",
+      "role": "Loire Valley"
     }
   ]
 }

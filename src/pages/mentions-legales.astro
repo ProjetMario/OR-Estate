@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layout/BaseLayout.astro";
+import BaseHead from "../components/global/BaseHead.astro";
+import TwoColumnLayout from "../components/TwoColumnLayout.jsx";
+
+import data from "../data/mentions-legales.json";
+---
+
+<BaseLayout>
+  <BaseHead title="Mentions Légales" />
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-8 md:pt-40 md:pb-12">
+    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Legal</span>
+    <h1 class="font-heading text-4xl md:text-5xl font-normal text-[#1A1A1A]">Legal Notice</h1>
+    <p class="mt-3 text-xs text-gray-400 font-light">Last updated: {data.updated}</p>
+  </section>
+  <TwoColumnLayout
+    data={{
+      sections: data.sections,
+      updated: data.updated,
+    }}
+    client:load
+  />
+</BaseLayout>
