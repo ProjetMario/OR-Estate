@@ -46,12 +46,34 @@ body {
   color: var(--color-gold);
 }
 
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold), var(--color-gold-dark));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
 .bg-gold {
   background-color: var(--color-gold);
 }
 
+.bg-gold-gradient {
+  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold), var(--color-gold-dark));
+}
+
 .border-gold {
   border-color: var(--color-gold);
+}
+
+/* Gold divider */
+.divider-gold {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+}
+
+/* Gold glow effect */
+.gold-glow {
+  box-shadow: 0 4px 24px rgba(199, 166, 106, 0.15);
 }
 
 /* Skeleton shimmer */

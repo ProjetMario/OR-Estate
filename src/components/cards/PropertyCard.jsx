@@ -13,7 +13,7 @@ export default function PropertyCard({ property }) {
             className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
           />
           {/* Type badge */}
-          <span className="absolute top-4 left-4 px-3 py-1 bg-white/90 backdrop-blur-sm text-[10px] uppercase tracking-widest text-[#1A1A1A]">
+          <span className="absolute top-4 left-4 px-3 py-1.5 bg-[#1A1A1A]/80 backdrop-blur-sm text-[10px] uppercase tracking-widest text-[#D4B97A]">
             {property.type}
           </span>
         </div>
@@ -46,7 +46,7 @@ export default function PropertyCard({ property }) {
             <span>{property.bathrooms} bath{property.bathrooms > 1 ? "s" : ""}</span>
           </div>
 
-          <p className="mt-3 text-base md:text-lg font-heading text-[#1A1A1A]">
+          <p className="mt-3 text-base md:text-lg font-heading text-[#C7A66A]">
             {property.priceFormatted}
           </p>
 

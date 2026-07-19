@@ -27,6 +27,13 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
+          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+          className="w-12 h-px bg-gradient-to-r from-[#D4B97A] via-[#C7A66A] to-[#A8884F] mb-6"
+        />
+
         <motion.h1
           initial={{ opacity: 0, y: 30 }}
           animate={inView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
@@ -35,7 +42,7 @@ export default function Hero() {
         >
           Exceptional Properties.
           <br />
-          <span className="italic">French Art of Living.</span>
+          <span className="italic text-[#D4B97A]">French Art of Living.</span>
         </motion.h1>
 
         <motion.p
@@ -55,13 +62,13 @@ export default function Hero() {
         >
           <a
             href="/properties"
-            className="px-8 py-4 bg-white text-[#1A1A1A] text-xs font-medium uppercase tracking-widest hover:bg-white/90 transition-colors duration-300"
+            className="px-8 py-4 bg-gradient-to-r from-[#D4B97A] via-[#C7A66A] to-[#A8884F] text-white text-xs font-medium uppercase tracking-widest hover:shadow-lg hover:shadow-[#C7A66A]/20 transition-all duration-300"
           >
             View Properties
           </a>
           <a
             href="/sell"
-            className="px-8 py-4 border border-white text-white text-xs font-medium uppercase tracking-widest hover:bg-white/10 transition-colors duration-300"
+            className="px-8 py-4 border border-[#C7A66A] text-[#D4B97A] text-xs font-medium uppercase tracking-widest hover:bg-[#C7A66A]/10 transition-colors duration-300"
           >
             Estimate My Property
           </a>
@@ -75,8 +82,8 @@ export default function Hero() {
         transition={{ duration: 0.8, delay: 1.5 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="text-white/60 text-[10px] uppercase tracking-[0.2em]">Scroll</span>
-        <div className="w-px h-8 bg-white/40 animate-pulse" />
+        <span className="text-[#D4B97A]/80 text-[10px] uppercase tracking-[0.2em]">Scroll</span>
+        <div className="w-px h-8 bg-gradient-to-b from-[#D4B97A] to-transparent animate-pulse" />
       </motion.div>
     </motion.section>
   );

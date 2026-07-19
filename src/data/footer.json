@@ -1,9 +1,9 @@
 {
   "brand": "Or Estates",
   "description": "Luxury real estate agency dedicated to exceptional properties and the French art of living. Curating the world's finest residences for discerning clients since 2010.",
-  "address": "48 Avenue Montaigne, 75008 Paris, France",
+  "address": "93 chemin de la combe, 73420 Voglans, France",
   "email": "contact@or-estates.com",
-  "phone": "+33 1 42 56 78 90",
+  "phone": "+33 7 57 83 02 62",
   "links": [
     { "label": "Properties", "href": "/properties" },
     { "label": "Services", "href": "/services" },

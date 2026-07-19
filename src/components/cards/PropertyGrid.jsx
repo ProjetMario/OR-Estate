@@ -29,6 +29,11 @@ export default function PropertyGrid({
         </div>
       )}
 
+      {/* Disclaimer */}
+      <p className="text-xs text-gray-400 font-light italic mb-8">
+        The properties shown below are illustrative examples only and do not represent current listings or active sales.
+      </p>
+
       {/* Grid */}
       <MotionWrapper
         type="fade-up"

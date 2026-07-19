@@ -18,9 +18,9 @@ export default function Footer({ data = {} }) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8">
           {/* Brand */}
           <div className="md:col-span-4">
-            <span className="font-heading text-3xl md:text-4xl text-[#1A1A1A] block mb-4">
-              {data.brand}
-            </span>
+            <a href="/" className="block mb-4">
+              <img src="/logo.svg" alt="Or Estates" className="h-10 w-auto" />
+            </a>
             <p className="text-sm font-light text-gray-500 leading-relaxed max-w-xs">
               {data.description}
             </p>

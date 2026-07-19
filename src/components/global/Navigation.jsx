@@ -29,9 +29,11 @@ export default function Navigation({ data = {}, transparent = false }) {
       <div className="max-w-7xl mx-auto flex flex-row items-center justify-between px-6 py-5 md:px-10 relative">
         {/* Logo */}
         <a href="/" className="relative z-10">
-          <span className={`font-heading text-xl md:text-2xl select-none tracking-tight ${textColor} transition-colors duration-300`}>
-            {title}
-          </span>
+          <img
+            src={transparent && !scrolled ? "/logo-white.svg" : "/logo.svg"}
+            alt="Or Estates"
+            className="h-8 md:h-10 w-auto transition-opacity duration-300"
+          />
         </a>
 
         {/* Desktop links */}
@@ -65,7 +67,7 @@ export default function Navigation({ data = {}, transparent = false }) {
         <div className="fixed inset-0 bg-[#FAFAF8] z-50 flex flex-col px-8 pt-6 lg:hidden">
           <div className="flex flex-row justify-between items-center py-2 mb-16">
             <a href="/" onClick={() => setOpen(false)}>
-              <span className="font-heading text-2xl text-[#1A1A1A] select-none">{title}</span>
+              <img src="/logo.svg" alt="Or Estates" className="h-8 w-auto" />
             </a>
             <button
               className="text-3xl cursor-pointer font-light text-[#1A1A1A] leading-none"
