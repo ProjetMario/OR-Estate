@@ -2,34 +2,105 @@
 import BaseLayout from "../layout/BaseLayout.astro";
 import BaseHead from "../components/global/BaseHead.astro";
 import MagazineCard from "../components/cards/MagazineCard.jsx";
-import { MotionWrapper } from "../components/utils/MotionWrapper.jsx";
+import { MotionWrapper, MotionChild } from "../components/utils/MotionWrapper.jsx";
 import Cta from "../components/global/Cta.jsx";
 
 import magazineData from "../data/magazine.json";
 import ctaData from "../data/cta.json";
+
+const featured = magazineData[0];
+const articles = magazineData.slice(1);
+const categories = [...new Set(magazineData.map(a => a.category))];
 ---
 
-<BaseLayout>
+<BaseLayout transparentNav={true}>
   <BaseHead title="Magazine" />
 
-  <!-- Page Header -->
-  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-32 pb-16 md:pt-40 md:pb-20">
-    <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-4">Magazine</span>
-    <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-normal text-[#1A1A1A] leading-tight max-w-3xl">
-      Insights & Inspiration
-    </h1>
-    <p class="mt-6 text-base font-light text-gray-500 leading-relaxed max-w-2xl">
-      Market analysis, lifestyle features, and architectural insights from the world of luxury real estate.
-    </p>
+  <!-- Featured Article Hero -->
+  <section class="relative w-full h-[70vh] min-h-[500px] overflow-hidden">
+    <img
+      src={featured.image}
+      alt={featured.title}
+      class="w-full h-full object-cover"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-black/10" />
+    <div class="relative z-10 flex flex-col justify-end h-full px-6 md:px-10 pb-16 max-w-7xl mx-auto">
+      <span class="inline-block px-3 py-1.5 bg-[#C7A66A] text-white text-[10px] uppercase tracking-widest mb-4 self-start">
+        {featured.category}
+      </span>
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl text-white font-normal leading-tight max-w-3xl mb-4">
+        {featured.title}
+      </h1>
+      <p class="text-sm text-white/70 font-light max-w-xl mb-6">
+        {featured.excerpt}
+      </p>
+      <div class="flex items-center gap-4">
+        <a href={`/magazine/${featured.slug}`} class="px-8 py-4 bg-gradient-to-r from-[#D4B97A] via-[#C7A66A] to-[#A8884F] text-white text-xs font-medium uppercase tracking-widest hover:shadow-lg hover:shadow-[#C7A66A]/20 transition-all duration-300">
+          Read Article
+        </a>
+        <span class="text-xs text-white/50 font-light">{featured.date} — {featured.author}</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category filters -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-16 pb-4">
+    <div class="flex flex-wrap gap-3 border-b border-[#E8E5E0] pb-6">
+      <button class="px-4 py-2 text-[11px] uppercase tracking-widest bg-[#1A1A1A] text-white">All</button>
+      {categories.map((cat) => (
+        <button class="px-4 py-2 text-[11px] uppercase tracking-widest text-gray-400 hover:text-[#1A1A1A] transition-colors">{cat}</button>
+      ))}
+    </div>
+  </section>
+
+  <!-- Page intro -->
+  <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pt-8 pb-4">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div>
+        <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Latest Articles</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-normal text-[#1A1A1A]">Insights & Inspiration</h2>
+      </div>
+      <p class="text-sm font-light text-gray-500 max-w-md">
+        Market analysis, lifestyle features, and architectural insights from the world of luxury real estate.
+      </p>
+    </div>
   </section>
 
   <!-- Articles Grid -->
   <section class="w-full max-w-7xl mx-auto px-6 md:px-10 pb-20">
     <MotionWrapper type="fade-up" isContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10" client:load>
-      {magazineData.map((article) => (
+      {articles.map((article) => (
         <MagazineCard article={article} client:load />
       ))}
     </MotionWrapper>
+  </section>
+
+  <!-- Topics section -->
+  <section class="w-full bg-[#1A1A1A]">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 section-padding">
+      <div class="text-center mb-12">
+        <span class="text-[11px] uppercase tracking-[0.2em] text-[#C7A66A] font-medium block mb-3">Explore</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-normal text-white">Topics We Cover</h2>
+      </div>
+      <MotionWrapper type="fade-up" isContainer className="grid grid-cols-2 md:grid-cols-4 gap-6" client:load>
+        <MotionChild className="border border-white/10 p-6 text-center hover:border-[#C7A66A]/50 transition-colors duration-300">
+          <span class="font-heading text-xl text-[#C7A66A] block mb-2">Market</span>
+          <p class="text-xs text-white/40 font-light">Price trends, investment outlook, and emerging hotspots</p>
+        </MotionChild>
+        <MotionChild className="border border-white/10 p-6 text-center hover:border-[#C7A66A]/50 transition-colors duration-300">
+          <span class="font-heading text-xl text-[#C7A66A] block mb-2">Architecture</span>
+          <p class="text-xs text-white/40 font-light">Design trends, heritage restoration, and sustainable building</p>
+        </MotionChild>
+        <MotionChild className="border border-white/10 p-6 text-center hover:border-[#C7A66A]/50 transition-colors duration-300">
+          <span class="font-heading text-xl text-[#C7A66A] block mb-2">Lifestyle</span>
+          <p class="text-xs text-white/40 font-light">The art of living, travel, and cultural experiences</p>
+        </MotionChild>
+        <MotionChild className="border border-white/10 p-6 text-center hover:border-[#C7A66A]/50 transition-colors duration-300">
+          <span class="font-heading text-xl text-[#C7A66A] block mb-2">Heritage</span>
+          <p class="text-xs text-white/40 font-light">Châteaux, historic estates, and preservation stories</p>
+        </MotionChild>
+      </MotionWrapper>
+    </div>
   </section>
 
   <Cta data={ctaData} client:load />
